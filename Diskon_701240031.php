@@ -3,11 +3,11 @@ function hitungTotalBayar($total, $isMember,
 $kodeVoucher) 
 { 
     if ($total <= 0) {                       // keputusan 1 
-        return -2; 
+        return -3; 
     } 
     $diskon = 0; 
     if ($total >= 500000) {                  // keputusan 2 
-        $diskon = 10; 
+        $diskon = 20; 
     } 
     if ($isMember) {                         // keputusan 3 
         $diskon = $diskon + 5; 
